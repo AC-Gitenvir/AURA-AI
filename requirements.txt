@@ -1,9 +1,22 @@
-# This file lists the Python packages required for the Aura AI Streamlit app.
-# Install them using the command: pip install -r requirements.txt
+Core Framework
+
 streamlit
+
+Real-time Video
+
 streamlit-webrtc
+
+Emotion Detection (AI)
+
 fer
-tensorflow
+tensorflow-cpu
 opencv-python-headless
+
+Generative AI (Chatbot)
+
 google-generativeai
+
+Utilities
+
+numpy
 moviepy
