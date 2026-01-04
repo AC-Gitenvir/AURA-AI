@@ -1,0 +1,55 @@
+Aura AI - Streamlit Application Setup Guide
+Welcome to the all-Python version of Aura AI, a full-stack application powered by Streamlit! As a B.Tech student, this project is a fantastic showcase of your skills in AI, computer vision, and web application development. This guide will walk you through setting up and running your application with a single command.
+
+Step 1: Get Your Gemini API Key
+The "AI Companion" chatbot is powered by Google's powerful Gemini model. You'll need a free API key to enable its functionality.
+
+Visit Google AI Studio: Go to https://aistudio.google.com/
+
+Sign In: Use your Google account to log in.
+
+Get API Key: Click on the "Get API key" button in the top left menu and then "Create API key".
+
+Copy the Key: A long string of characters will be generated. Copy this key immediately and keep it safe! This is your secret API key.
+
+Step 2: Project Setup
+A. Create Your Project Folder Structure
+For the application to work correctly, you must organize your files exactly like this:
+
+AuraAI-Streamlit/
+├── .streamlit/
+│   └── secrets.toml
+├── main.py
+└── requirements.txt
+
+B. Add Your API Key
+Open the .streamlit/secrets.toml file in a text editor. You will see a line that says GEMINI_API_KEY = "PASTE_YOUR_GEMINI_API_KEY_HERE". Replace the placeholder text with the actual API key you copied from Google AI Studio.
+
+C. Install Python Libraries
+Open a Terminal (like Command Prompt on Windows, or Terminal on macOS/Linux).
+
+Navigate to your project folder using the cd command (e.g., cd path/to/your/AuraAI-Streamlit).
+
+(Highly Recommended) Create and Activate a Virtual Environment: This keeps your project's dependencies isolated from your main Python installation. It's a best practice for any Python project.
+
+# Create the environment (you only need to do this once)
+python -m venv venv
+
+# Activate the environment (you need to do this every time you work on the project)
+# On Windows:
+venv\Scripts\activate
+# On macOS/Linux:
+source venv/bin/activate
+
+Install all required packages at once from your requirements.txt file:
+
+pip install -r requirements.txt
+
+This might take a few minutes as it needs to download several libraries, including TensorFlow which is quite large.
+
+Step 3: Run the Application!
+You're all set! With your terminal still open in the project folder and the virtual environment activated, run the following single command:
+
+streamlit run main.py
+
+Your web browser will automatically open a new tab with the Aura AI application running live. You can now interact with the sentiment analysis feed and chat with your AI companion.
